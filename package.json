@@ -9,5 +9,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevinogunlowo/lab-session-1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kevinogunlowo/lab-session-1/issues"
+  },
+  "homepage": "https://github.com/kevinogunlowo/lab-session-1#readme",
+  "description": "",
+  "dependencies": {
+    "mongodb": "^6.20.0"
+  }
 }
